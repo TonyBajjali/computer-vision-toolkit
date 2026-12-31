@@ -26,8 +26,17 @@
   environment. Other code there that uses `ImageMath` on untrusted images could crash.
 - **Plan:** raise the version in `requirements-dev.txt` when a patched release appears.
 
-The CI audit job checks the runtime dependencies *and* the development tools. This finding is
-listed there by name as a known exception, so any other finding still fails the job.
+### What the automated check covers
+
+The CI audit job runs on pushes to `main` and on pull requests. It checks the packages pinned in
+`requirements.txt` and `requirements-dev.txt`.
+
+- **One exception:** CVE-2026-137940 is the only authorized exception. Every run still prints it.
+- **Everything else fails:** any other known vulnerability in the scanned packages fails the job.
+- **Not covered:** packages that the pinned packages install themselves (transitive dependencies),
+  and other versions that the test jobs may install.
+
+Passing this check does not guarantee that a complete environment is free from vulnerabilities.
 
 ## Reporting a problem
 
