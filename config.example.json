@@ -1,0 +1,15 @@
+{
+  "detector": {
+    "min_radius": 12,
+    "colour": {
+      "bands": [
+        { "name": "red", "low": 165, "high": 8 },
+        { "name": "orange", "low": 9, "high": 21 },
+        { "name": "yellow", "low": 22, "high": 34 },
+        { "name": "green", "low": 35, "high": 88 },
+        { "name": "blue", "low": 89, "high": 135 }
+      ]
+    }
+  },
+  "tracker": { "max_missed": 15 }
+}

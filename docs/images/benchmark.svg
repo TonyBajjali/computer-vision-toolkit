@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 500" font-family="system-ui, sans-serif" font-size="13" role="img" aria-label="F1 score per condition, original and improved">
+<style>.bg{fill:#ffffff}.t{fill:#191919}.m{fill:#666666}.g{stroke:#e4e4e1}.o{fill:#f47230}.n{fill:#257de0}.l{stroke:#c9c9c5}@media(prefers-color-scheme:dark){.bg{fill:#191919}.t{fill:#efefef}.m{fill:#9c9c9c}.g{stroke:#343432}.o{fill:#e76624}.n{fill:#338ced}.l{stroke:#55554f}}</style>
+<rect class="bg" width="680" height="500"/>
+<text class="t" x="16" y="26" font-size="16" font-weight="600">Circle detection: F1 score, generated images of the final test</text>
+<circle class="o" cx="176" cy="46" r="5"/><text class="m" x="187" y="51">Original</text><circle class="n" cx="262" cy="46" r="5"/><text class="m" x="273" y="51">Improved</text>
+<line class="g" x1="170" x2="170" y1="62" y2="460"/><text class="m" x="170" y="480" text-anchor="middle">0</text>
+<line class="g" x1="282.5" x2="282.5" y1="62" y2="460"/><text class="m" x="282.5" y="480" text-anchor="middle">0.25</text>
+<line class="g" x1="395.0" x2="395.0" y1="62" y2="460"/><text class="m" x="395.0" y="480" text-anchor="middle">0.5</text>
+<line class="g" x1="507.5" x2="507.5" y1="62" y2="460"/><text class="m" x="507.5" y="480" text-anchor="middle">0.75</text>
+<line class="g" x1="620" x2="620" y1="62" y2="460"/><text class="m" x="620" y="480" text-anchor="middle">1</text>
+<text class="t" x="156" y="82" text-anchor="end">small</text><line class="l" stroke-width="2" x1="170.0" x2="620.0" y1="78" y2="78"/><circle class="n" cx="620.0" cy="78" r="6"/><circle class="o" cx="170.0" cy="78" r="4.5"/>
+<text class="t" x="156" y="108" text-anchor="end">large</text><line class="l" stroke-width="2" x1="170.0" x2="620.0" y1="104" y2="104"/><circle class="n" cx="620.0" cy="104" r="6"/><circle class="o" cx="170.0" cy="104" r="4.5"/>
+<text class="t" x="156" y="134" text-anchor="end">low contrast</text><line class="l" stroke-width="2" x1="294.20000000000005" x2="620.0" y1="130" y2="130"/><circle class="n" cx="620.0" cy="130" r="6"/><circle class="o" cx="294.2" cy="130" r="4.5"/>
+<text class="t" x="156" y="160" text-anchor="end">mixed</text><line class="l" stroke-width="2" x1="350.0" x2="515.6" y1="156" y2="156"/><circle class="n" cx="515.6" cy="156" r="6"/><circle class="o" cx="350.0" cy="156" r="4.5"/>
+<text class="t" x="156" y="186" text-anchor="end">overlap</text><line class="l" stroke-width="2" x1="356.75" x2="620.0" y1="182" y2="182"/><circle class="n" cx="620.0" cy="182" r="6"/><circle class="o" cx="356.8" cy="182" r="4.5"/>
+<text class="t" x="156" y="212" text-anchor="end">distractors</text><line class="l" stroke-width="2" x1="402.65" x2="465.65000000000003" y1="208" y2="208"/><circle class="n" cx="465.7" cy="208" r="6"/><circle class="o" cx="402.6" cy="208" r="4.5"/>
+<text class="t" x="156" y="238" text-anchor="end">dark</text><line class="l" stroke-width="2" x1="584.0" x2="620.0" y1="234" y2="234"/><circle class="n" cx="620.0" cy="234" r="6"/><circle class="o" cx="584.0" cy="234" r="4.5"/>
+<text class="t" x="156" y="264" text-anchor="end">bright</text><line class="l" stroke-width="2" x1="597.5" x2="620.0" y1="260" y2="260"/><circle class="n" cx="620.0" cy="260" r="6"/><circle class="o" cx="597.5" cy="260" r="4.5"/>
+<text class="t" x="156" y="290" text-anchor="end">background colour</text><line class="l" stroke-width="2" x1="600.65" x2="620.0" y1="286" y2="286"/><circle class="n" cx="620.0" cy="286" r="6"/><circle class="o" cx="600.6" cy="286" r="4.5"/>
+<text class="t" x="156" y="316" text-anchor="end">occlusion</text><line class="l" stroke-width="2" x1="605.15" x2="620.0" y1="312" y2="312"/><circle class="n" cx="620.0" cy="312" r="6"/><circle class="o" cx="605.1" cy="312" r="4.5"/>
+<text class="t" x="156" y="342" text-anchor="end">colour range</text><line class="l" stroke-width="2" x1="607.8499999999999" x2="620.0" y1="338" y2="338"/><circle class="n" cx="620.0" cy="338" r="6"/><circle class="o" cx="607.8" cy="338" r="4.5"/>
+<text class="t" x="156" y="368" text-anchor="end">standard</text><line class="l" stroke-width="2" x1="620.0" x2="620.0" y1="364" y2="364"/><circle class="n" cx="620.0" cy="364" r="6"/><circle class="o" cx="620.0" cy="364" r="4.5"/>
+<text class="t" x="156" y="394" text-anchor="end">tinted light</text><line class="l" stroke-width="2" x1="620.0" x2="620.0" y1="390" y2="390"/><circle class="n" cx="620.0" cy="390" r="6"/><circle class="o" cx="620.0" cy="390" r="4.5"/>
+<text class="t" x="156" y="420" text-anchor="end">background texture</text><line class="l" stroke-width="2" x1="620.0" x2="615.95" y1="416" y2="416"/><circle class="n" cx="616.0" cy="416" r="6"/><circle class="o" cx="620.0" cy="416" r="4.5"/>
+<text class="t" x="156" y="446" text-anchor="end">noise blur</text><line class="l" stroke-width="2" x1="620.0" x2="620.0" y1="442" y2="442"/><circle class="n" cx="620.0" cy="442" r="6"/><circle class="o" cx="620.0" cy="442" r="4.5"/>
+</svg>
